@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Descubre República Dominicana</title>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Descubre República Dominicana</h1>
+
+        <p>Un país lleno de belleza, cultura y tradición.</p>
+
+        <nav>
+
+            <ul>
+
+                <li><a href="#inicio">Inicio</a></li>
+
+                <li><a href="#lugares">Lugares turísticos</a></li>
+
+                <li><a href="#cultura">Nuestra cultura</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section id="inicio">
+
+            <h2>Bienvenidos a nuestro país</h2>
+
+            <p>
+
+                República Dominicana es un hermoso país
+
+                ubicado en el Caribe. Es conocido por sus
+
+                playas, paisajes naturales, música y gastronomía.
+
+            </p>
+
+            <img
+
+                src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=800"
+
+                alt="Hermosa playa tropical de República Dominicana">
+
+        </section>
+
+        <section id="lugares">
+
+            <h2>Lugares turísticos</h2>
+
+            <h3>Destinos que debes conocer</h3>
+
+            <p>
+
+                Nuestro país tiene lugares maravillosos
+
+                que atraen a turistas de todo el mundo.
+
+            </p>
+
+            <ul>
+
+                <li>Punta Cana</li>
+
+                <li>Isla Saona</li>
+
+                <li>Puerto Plata</li>
+
+                <li>Samaná</li>
+
+                <li>Santo Domingo</li>
+
+            </ul>
+
+            <img
+
+                src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800"
+
+                alt="Playa de arena blanca y agua azul">
+
+            <img
+
+                src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=800"
+
+                alt="Paisaje de una playa tropical">
+
+        </section>
+
+        <section id="cultura">
+
+            <h2>Nuestra cultura y tradiciones</h2>
+
+            <p>
+
+                La cultura dominicana se caracteriza por
+
+                el merengue, la bachata, sus comidas típicas
+
+                y sus celebraciones.
+
+            </p>
+
+            <h3>Tradiciones dominicanas</h3>
+
+            <ul>
+
+                <li>El baile del merengue.</li>
+
+                <li>La música bachata.</li>
+
+                <li>La gastronomía dominicana.</li>
+
+                <li>Las fiestas y carnavales.</li>
+
+            </ul>
+
+            <p>
+
+                Conoce más sobre nuestro país visitando
+
+                el portal oficial de turismo:
+
+            </p>
+
+            <a href="https://www.godominicanrepublic.com/"
+
+               target="_blank"
+
+               rel="noopener noreferrer">
+
+                Turismo de República Dominicana
+
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>Proyecto académico de HTML.</p>
+
+        <p>Descubre República Dominicana.</p>
+
+        <p>Gracias por visitar nuestra página web.</p>
+
+    </footer>
+
+</body>
+
+</html>
